@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import type { Asset } from './types';
 import { AssetDetailDrawer } from './components/assets/AssetDetailDrawer';
 import './index.css';
